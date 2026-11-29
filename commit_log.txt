@@ -1103,3 +1103,4 @@
 [2026-11-28 20:30:27] (7/9) chore: update dependencies
 [2026-11-28 20:30:27] (8/9) style: consistent spacing and indentation
 [2026-11-28 20:30:27] (9/9) perf: cache repeated lookups
+[2026-11-29 20:50:25] (1/1) docs: update README with new details

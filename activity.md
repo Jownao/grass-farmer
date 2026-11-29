@@ -1106,3 +1106,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-11-28 20:30:27` — chore: update dependencies
 - `2026-11-28 20:30:27` — style: consistent spacing and indentation
 - `2026-11-28 20:30:27` — perf: cache repeated lookups
+- `2026-11-29 20:50:25` — docs: update README with new details
