@@ -1107,3 +1107,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-11-28 20:30:27` — style: consistent spacing and indentation
 - `2026-11-28 20:30:27` — perf: cache repeated lookups
 - `2026-11-29 20:50:25` — docs: update README with new details
+- `2026-12-01 03:03:46` — docs: clarify function purpose
