@@ -1109,3 +1109,4 @@
 [2026-12-02 11:14:54] (1/1) style: align code with conventions
 [2026-12-03 15:15:16] (1/6) docs: update changelog
 [2026-12-03 15:15:16] (2/6) chore: remove dead code
+[2026-12-03 15:15:16] (3/6) chore: reorganize file structure
