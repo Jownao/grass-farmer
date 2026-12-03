@@ -1110,3 +1110,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-01 03:03:46` — docs: clarify function purpose
 - `2026-12-01 03:03:46` — style: align code with conventions
 - `2026-12-02 11:14:54` — style: align code with conventions
+- `2026-12-03 15:15:16` — docs: update changelog
