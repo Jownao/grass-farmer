@@ -1116,3 +1116,4 @@
 [2026-12-04 21:08:22] (1/9) refactor: rename variables for clarity
 [2026-12-04 21:08:22] (2/9) perf: cache repeated lookups
 [2026-12-04 21:08:22] (3/9) fix: minor bug fixes and improvements
+[2026-12-04 21:08:22] (4/9) docs: update changelog
