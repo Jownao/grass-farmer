@@ -1132,3 +1132,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-05 20:50:23` — chore: update .gitignore
 - `2026-12-05 20:50:23` — refactor: extract helper functions
 - `2026-12-05 20:50:23` — chore: update dependencies
+- `2026-12-05 20:50:23` — style: align code with conventions

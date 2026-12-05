@@ -1129,3 +1129,4 @@
 [2026-12-05 20:50:23] (5/10) chore: update .gitignore
 [2026-12-05 20:50:23] (6/10) refactor: extract helper functions
 [2026-12-05 20:50:23] (7/10) chore: update dependencies
+[2026-12-05 20:50:23] (8/10) style: align code with conventions
