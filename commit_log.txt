@@ -1127,3 +1127,4 @@
 [2026-12-05 20:50:23] (3/10) fix: minor bug fixes and improvements
 [2026-12-05 20:50:23] (4/10) docs: add inline comments
 [2026-12-05 20:50:23] (5/10) chore: update .gitignore
+[2026-12-05 20:50:23] (6/10) refactor: extract helper functions
