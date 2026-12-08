@@ -1137,3 +1137,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-05 20:50:24` — refactor: extract helper functions
 - `2026-12-06 20:52:39` — chore: update dependencies
 - `2026-12-06 20:52:39` — chore: reorganize file structure
+- `2026-12-08 02:30:11` — docs: improve documentation clarity
