@@ -1143,3 +1143,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-08 23:44:27` — chore: remove dead code
 - `2026-12-08 23:44:27` — perf: cache repeated lookups
 - `2026-12-10 03:32:12` — fix: handle null values properly
+- `2026-12-10 03:32:12` — style: consistent spacing and indentation
