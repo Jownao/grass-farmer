@@ -1139,3 +1139,4 @@
 [2026-12-08 02:30:11] (3/3) refactor: improve code readability
 [2026-12-08 23:44:27] (1/2) chore: remove dead code
 [2026-12-08 23:44:27] (2/2) perf: cache repeated lookups
+[2026-12-10 03:32:12] (1/7) fix: handle null values properly
