@@ -1146,3 +1146,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-10 03:32:12` — style: consistent spacing and indentation
 - `2026-12-10 03:32:12` — docs: update changelog
 - `2026-12-10 03:32:12` — chore: reorganize file structure
+- `2026-12-10 03:32:12` — chore: reorganize file structure
