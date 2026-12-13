@@ -1162,3 +1162,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-12 06:05:18` — docs: clarify function purpose
 - `2026-12-12 06:05:18` — chore: routine maintenance
 - `2026-12-12 06:05:18` — style: format code according to style guide
+- `2026-12-13 04:50:20` — fix: correct off-by-one error
