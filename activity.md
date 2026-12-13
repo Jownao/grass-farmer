@@ -1167,3 +1167,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-13 04:50:20` — docs: clarify function purpose
 - `2026-12-13 04:50:20` — chore: routine maintenance
 - `2026-12-13 04:50:20` — chore: remove dead code
+- `2026-12-13 04:50:20` — refactor: simplify logic
