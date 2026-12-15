@@ -1179,3 +1179,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-15 10:16:26` — perf: optimize performance
 - `2026-12-15 10:16:26` — docs: clarify function purpose
 - `2026-12-15 10:16:26` — chore: routine maintenance
+- `2026-12-15 10:16:26` — fix: resolve edge case in input handling
