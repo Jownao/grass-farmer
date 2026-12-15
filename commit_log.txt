@@ -1174,3 +1174,4 @@
 [2026-12-14 03:57:28] (1/2) docs: add inline comments
 [2026-12-14 03:57:28] (2/2) refactor: rename variables for clarity
 [2026-12-15 10:16:26] (1/4) perf: optimize performance
+[2026-12-15 10:16:26] (2/4) docs: clarify function purpose
