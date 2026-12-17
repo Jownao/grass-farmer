@@ -1192,3 +1192,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-16 21:21:19` — docs: update changelog
 - `2026-12-17 18:00:56` — perf: optimize performance
 - `2026-12-17 18:00:56` — chore: update .gitignore
+- `2026-12-17 18:00:56` — fix: handle null values properly
