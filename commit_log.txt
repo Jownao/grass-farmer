@@ -1206,3 +1206,4 @@
 [2026-12-21 21:15:41] (3/7) perf: cache repeated lookups
 [2026-12-21 21:15:41] (4/7) style: consistent spacing and indentation
 [2026-12-21 21:15:41] (5/7) style: consistent spacing and indentation
+[2026-12-21 21:15:41] (6/7) fix: handle null values properly

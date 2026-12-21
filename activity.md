@@ -1209,3 +1209,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-21 21:15:41` — perf: cache repeated lookups
 - `2026-12-21 21:15:41` — style: consistent spacing and indentation
 - `2026-12-21 21:15:41` — style: consistent spacing and indentation
+- `2026-12-21 21:15:41` — fix: handle null values properly
