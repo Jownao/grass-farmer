@@ -1220,3 +1220,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-23 19:15:27` — style: format code according to style guide
 - `2026-12-23 19:15:27` — refactor: improve code readability
 - `2026-12-24 19:11:53` — refactor: improve code readability
+- `2026-12-25 18:57:23` — fix: correct off-by-one error
