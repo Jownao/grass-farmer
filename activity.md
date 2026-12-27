@@ -1224,3 +1224,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-26 17:48:59` — style: align code with conventions
 - `2026-12-26 17:48:59` — docs: improve documentation clarity
 - `2026-12-26 17:48:59` — fix: minor bug fixes and improvements
+- `2026-12-27 18:12:25` — fix: handle null values properly
