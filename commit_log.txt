@@ -1223,3 +1223,4 @@
 [2026-12-26 17:48:59] (3/3) fix: minor bug fixes and improvements
 [2026-12-27 18:12:25] (1/6) fix: handle null values properly
 [2026-12-27 18:12:25] (2/6) refactor: extract helper functions
+[2026-12-27 18:12:25] (3/6) chore: reorganize file structure
