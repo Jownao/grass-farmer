@@ -1238,3 +1238,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-28 22:55:26` — style: format code according to style guide
 - `2026-12-28 22:55:26` — chore: update dependencies
 - `2026-12-28 22:55:26` — style: align code with conventions
+- `2026-12-29 20:23:55` — fix: correct off-by-one error
