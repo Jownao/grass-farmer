@@ -1241,3 +1241,4 @@
 [2026-12-30 23:48:37] (1/5) chore: routine maintenance
 [2026-12-30 23:48:37] (2/5) style: align code with conventions
 [2026-12-30 23:48:37] (3/5) refactor: improve code readability
+[2026-12-30 23:48:37] (4/5) refactor: extract helper functions
