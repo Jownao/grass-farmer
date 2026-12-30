@@ -1245,3 +1245,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-30 23:48:37` — style: align code with conventions
 - `2026-12-30 23:48:37` — refactor: improve code readability
 - `2026-12-30 23:48:37` — refactor: extract helper functions
+- `2026-12-30 23:48:37` — chore: remove dead code
