@@ -1248,3 +1248,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2026-12-30 23:48:37` — chore: remove dead code
 - `2026-12-31 20:08:50` — docs: add inline comments
 - `2026-12-31 20:08:50` — chore: update .gitignore
+- `2026-12-31 20:08:50` — refactor: simplify logic
