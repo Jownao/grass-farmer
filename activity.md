@@ -1255,3 +1255,4 @@ This file is updated automatically by the GitHub Actions workflow.
 - `2027-01-01 20:24:14` — refactor: extract helper functions
 - `2027-01-01 20:24:14` — refactor: improve code readability
 - `2027-01-02 18:40:53` — refactor: simplify logic
+- `2027-01-02 18:40:53` — fix: handle null values properly

@@ -1252,3 +1252,4 @@
 [2027-01-01 20:24:14] (3/4) refactor: extract helper functions
 [2027-01-01 20:24:14] (4/4) refactor: improve code readability
 [2027-01-02 18:40:53] (1/3) refactor: simplify logic
+[2027-01-02 18:40:53] (2/3) fix: handle null values properly
